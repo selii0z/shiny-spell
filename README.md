@@ -2,8 +2,8 @@
 
 Jeu d'action en 3D pour Android.
 
-**[Télécharger la version 1.9.1](https://github.com/selii0z/shiny-spell/raw/main/Shiny-Spell-1.9.1.apk)** (64 Mo)
+**[Télécharger la version 2.0](https://github.com/selii0z/shiny-spell/raw/main/Shiny-Spell-2.0.apk)** (64 Mo)
 
 Ouvre le fichier sur ton téléphone pour installer le jeu. Android peut demander d'autoriser l'installation depuis ton navigateur. Les mises à jour sont ensuite proposées à l'ouverture du jeu.
 
-Nouveautés : Nouvelle musique du menu, niveau 100 atteint en ~100 h, bonus d'Expérience sans limite, plus d'XP dans les gros donjons, pseudo modifiable contre 1000 or, familiers beaucoup plus rares, plus de fond vert au lancement.
+Nouveautés : 20 stats, chaque pièce de parure a ses propres stats, la Forge et ses runes, des défis pour gagner les familiers, un guide Optimiser dans l'encyclopédie et des donjons plus durs.
